@@ -7,6 +7,8 @@ import PyPDF2
 from PIL import Image
 
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 genai.configure(api_key=os .getenv("GOOGLE API KEY"))
